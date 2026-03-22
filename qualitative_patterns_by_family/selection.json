@@ -1,0 +1,1381 @@
+{
+  "seed": 1337,
+  "steps": [
+    1,
+    100,
+    200,
+    300,
+    400
+  ],
+  "families_included": [
+    "func_basic",
+    "func_pm_ctrl_shuffle",
+    "combine_file",
+    "combine_module",
+    "lm_rewrite"
+  ],
+  "selection": {
+    "func_basic": {
+      "1": [
+        {
+          "instance_id": "pallets__jinja.ada0a9a6.func_basic__xfu6dk6y",
+          "path": "all_steps/step_1/train/pallets__jinja.ada0a9a6.func_basic__xfu6dk6y_2.json",
+          "total_reward": 0.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0,
+            "file_reward": 0,
+            "module_reward": 0,
+            "entity_reward": 0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "andialbrecht__sqlparse.e57923b3.func_basic__rurnsxe6",
+          "path": "all_steps/step_1/train/andialbrecht__sqlparse.e57923b3.func_basic__rurnsxe6_0.json",
+          "total_reward": 2.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "jawah__charset_normalizer.1fdd6463.func_basic__l4offbba",
+          "path": "all_steps/step_1/train/jawah__charset_normalizer.1fdd6463.func_basic__l4offbba_2.json",
+          "total_reward": 0.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0,
+            "file_reward": 0,
+            "module_reward": 0,
+            "entity_reward": 0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_basic__nlm1oc5h",
+          "path": "all_steps/step_1/train/scanny__python-pptx.278b47b1.func_basic__nlm1oc5h_2.json",
+          "total_reward": 0.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 2
+        }
+      ],
+      "100": [
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_basic__f8oqc4ny",
+          "path": "all_steps/step_100/train/scanny__python-pptx.278b47b1.func_basic__f8oqc4ny_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "pydata__patsy.a5d16484.func_basic__djvwfqhi",
+          "path": "all_steps/step_100/train/pydata__patsy.a5d16484.func_basic__djvwfqhi_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "pydata__patsy.a5d16484.func_basic__djvwfqhi",
+          "path": "all_steps/step_100/train/pydata__patsy.a5d16484.func_basic__djvwfqhi_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "pallets__jinja.ada0a9a6.func_basic__x8i62xef",
+          "path": "all_steps/step_100/train/pallets__jinja.ada0a9a6.func_basic__x8i62xef_3.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ],
+      "200": [
+        {
+          "instance_id": "pallets__click.fde47b4b.func_basic__67fa6364",
+          "path": "all_steps/step_200/train/pallets__click.fde47b4b.func_basic__67fa6364_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_basic__fata031p",
+          "path": "all_steps/step_200/train/scanny__python-pptx.278b47b1.func_basic__fata031p_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "pylint-dev__astroid.b114f6b5.func_basic__waf7m0tp",
+          "path": "all_steps/step_200/train/pylint-dev__astroid.b114f6b5.func_basic__waf7m0tp_3.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "tkrajina__gpxpy.09fc46b3.func_basic__4p91nqdh",
+          "path": "all_steps/step_200/train/tkrajina__gpxpy.09fc46b3.func_basic__4p91nqdh_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        }
+      ],
+      "300": [
+        {
+          "instance_id": "pygments__pygments.27649ebb.func_basic__llk0zp9c",
+          "path": "all_steps/step_300/train/pygments__pygments.27649ebb.func_basic__llk0zp9c_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "spulec__freezegun.5f171db0.func_basic__y1yif0o5",
+          "path": "all_steps/step_300/train/spulec__freezegun.5f171db0.func_basic__y1yif0o5_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "pallets__jinja.ada0a9a6.func_basic__eoeu3emx",
+          "path": "all_steps/step_300/train/pallets__jinja.ada0a9a6.func_basic__eoeu3emx_0.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "davidhalter__parso.338a5760.func_basic__ru17a9em",
+          "path": "all_steps/step_300/train/davidhalter__parso.338a5760.func_basic__ru17a9em_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ],
+      "400": [
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_basic__j9y48zm9",
+          "path": "all_steps/step_400/train/scanny__python-pptx.278b47b1.func_basic__j9y48zm9_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "mahmoud__glom.fb3c4e76.func_basic__w48rl45c",
+          "path": "all_steps/step_400/train/mahmoud__glom.fb3c4e76.func_basic__w48rl45c_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "pydicom__pydicom.7d361b3d.func_basic__0nzn95c6",
+          "path": "all_steps/step_400/train/pydicom__pydicom.7d361b3d.func_basic__0nzn95c6_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "tkrajina__gpxpy.09fc46b3.func_basic__r34oivyp",
+          "path": "all_steps/step_400/train/tkrajina__gpxpy.09fc46b3.func_basic__r34oivyp_3.json",
+          "total_reward": 2.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.0,
+            "file_reward": 1.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ]
+    },
+    "func_pm_ctrl_shuffle": {
+      "1": [
+        {
+          "instance_id": "lepture__mistune.bf54ef67.func_pm_ctrl_shuffle__9427belt",
+          "path": "all_steps/step_1/train/lepture__mistune.bf54ef67.func_pm_ctrl_shuffle__9427belt_3.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "python-trio__trio.cfbbe2c1.func_pm_ctrl_shuffle__bdc8rwan",
+          "path": "all_steps/step_1/train/python-trio__trio.cfbbe2c1.func_pm_ctrl_shuffle__bdc8rwan_0.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "sunpy__sunpy.f8edfd5c.func_pm_ctrl_shuffle__e417hrfp",
+          "path": "all_steps/step_1/train/sunpy__sunpy.f8edfd5c.func_pm_ctrl_shuffle__e417hrfp_2.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "getnikola__nikola.0f4c230e.func_pm_ctrl_shuffle__vs8ncoxj",
+          "path": "all_steps/step_1/train/getnikola__nikola.0f4c230e.func_pm_ctrl_shuffle__vs8ncoxj_0.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 0
+        }
+      ],
+      "100": [
+        {
+          "instance_id": "HIPS__autograd.ac044f0d.func_pm_ctrl_shuffle__hqswprw7",
+          "path": "all_steps/step_100/train/HIPS__autograd.ac044f0d.func_pm_ctrl_shuffle__hqswprw7_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "python-openxml__python-docx.0cf6d71f.func_pm_ctrl_shuffle__ffn9v5j7",
+          "path": "all_steps/step_100/train/python-openxml__python-docx.0cf6d71f.func_pm_ctrl_shuffle__ffn9v5j7_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "HIPS__autograd.ac044f0d.func_pm_ctrl_shuffle__hqswprw7",
+          "path": "all_steps/step_100/train/HIPS__autograd.ac044f0d.func_pm_ctrl_shuffle__hqswprw7_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff.50a1c4b6.func_pm_ctrl_shuffle__zuska3po",
+          "path": "all_steps/step_100/train/sqlfluff__sqlfluff.50a1c4b6.func_pm_ctrl_shuffle__zuska3po_0.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        }
+      ],
+      "200": [
+        {
+          "instance_id": "mahmoud__glom.fb3c4e76.func_pm_ctrl_shuffle__41uz9js5",
+          "path": "all_steps/step_200/train/mahmoud__glom.fb3c4e76.func_pm_ctrl_shuffle__41uz9js5_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "marshmallow-code__marshmallow.9716fc62.func_pm_ctrl_shuffle__u7v7rfxx",
+          "path": "all_steps/step_200/train/marshmallow-code__marshmallow.9716fc62.func_pm_ctrl_shuffle__u7v7rfxx_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "bottlepy__bottle.a8dfef30.func_pm_ctrl_shuffle__r6iirzba",
+          "path": "all_steps/step_200/train/bottlepy__bottle.a8dfef30.func_pm_ctrl_shuffle__r6iirzba_3.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "marshmallow-code__marshmallow.9716fc62.func_pm_ctrl_shuffle__u7v7rfxx",
+          "path": "all_steps/step_200/train/marshmallow-code__marshmallow.9716fc62.func_pm_ctrl_shuffle__u7v7rfxx_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ],
+      "300": [
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__udxb692q",
+          "path": "all_steps/step_300/train/scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__udxb692q_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__v8j3sl0x",
+          "path": "all_steps/step_300/train/scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__v8j3sl0x_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__udxb692q",
+          "path": "all_steps/step_300/train/scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__udxb692q_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__v8j3sl0x",
+          "path": "all_steps/step_300/train/scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__v8j3sl0x_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ],
+      "400": [
+        {
+          "instance_id": "pandas-dev__pandas.95280573.func_pm_ctrl_shuffle__7ci62fyb",
+          "path": "all_steps/step_400/train/pandas-dev__pandas.95280573.func_pm_ctrl_shuffle__7ci62fyb_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "luozhouyang__python-string-similarity.115acaac.func_pm_ctrl_shuffle__ni1hji13",
+          "path": "all_steps/step_400/train/luozhouyang__python-string-similarity.115acaac.func_pm_ctrl_shuffle__ni1hji13_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "mido__mido.a0158ff9.func_pm_ctrl_shuffle__h0d257gs",
+          "path": "all_steps/step_400/train/mido__mido.a0158ff9.func_pm_ctrl_shuffle__h0d257gs_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__a5cmrept",
+          "path": "all_steps/step_400/train/tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__a5cmrept_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        }
+      ]
+    },
+    "combine_file": {
+      "1": [
+        {
+          "instance_id": "pallets__click.fde47b4b.combine_file__jfo9vm8g",
+          "path": "all_steps/step_1/train/pallets__click.fde47b4b.combine_file__jfo9vm8g_2.json",
+          "total_reward": 0.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "pygments__pygments.27649ebb.combine_file__4zwk24my",
+          "path": "all_steps/step_1/train/pygments__pygments.27649ebb.combine_file__4zwk24my_2.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "django-money__django-money.835c1ab8.combine_file__vthyqfkt",
+          "path": "all_steps/step_1/train/django-money__django-money.835c1ab8.combine_file__vthyqfkt_3.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "modin-project__modin.8c7799fd.combine_file__3yqhqq77",
+          "path": "all_steps/step_1/train/modin-project__modin.8c7799fd.combine_file__3yqhqq77_1.json",
+          "total_reward": 2.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 1
+        }
+      ],
+      "100": [
+        {
+          "instance_id": "pydata__patsy.a5d16484.combine_file__pq7q62es",
+          "path": "all_steps/step_100/train/pydata__patsy.a5d16484.combine_file__pq7q62es_3.json",
+          "total_reward": 3.333333333333333,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.333333333333333,
+            "file_reward": 1.0,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "facebookresearch__hydra.0f03eb60.combine_file__pqh6xp6l",
+          "path": "all_steps/step_100/train/facebookresearch__hydra.0f03eb60.combine_file__pqh6xp6l_1.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 0.5,
+            "entity_reward": 0.5,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "lepture__mistune.bf54ef67.combine_file__ozl5jgqo",
+          "path": "all_steps/step_100/train/lepture__mistune.bf54ef67.combine_file__ozl5jgqo_0.json",
+          "total_reward": 3.8,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.8,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.8,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "pydata__patsy.a5d16484.combine_file__pq7q62es",
+          "path": "all_steps/step_100/train/pydata__patsy.a5d16484.combine_file__pq7q62es_2.json",
+          "total_reward": 3.333333333333333,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.333333333333333,
+            "file_reward": 1.0,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        }
+      ],
+      "200": [
+        {
+          "instance_id": "oauthlib__oauthlib.1fd52536.combine_file__wavit2gi",
+          "path": "all_steps/step_200/train/oauthlib__oauthlib.1fd52536.combine_file__wavit2gi_2.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "oauthlib__oauthlib.1fd52536.combine_file__wavit2gi",
+          "path": "all_steps/step_200/train/oauthlib__oauthlib.1fd52536.combine_file__wavit2gi_0.json",
+          "total_reward": 3.6666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.6666666666666665,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "oauthlib__oauthlib.1fd52536.combine_file__wavit2gi",
+          "path": "all_steps/step_200/train/oauthlib__oauthlib.1fd52536.combine_file__wavit2gi_3.json",
+          "total_reward": 3.6666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.6666666666666665,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "pyutils__line_profiler.a646bf0f.combine_file__sa493cv1",
+          "path": "all_steps/step_200/train/pyutils__line_profiler.a646bf0f.combine_file__sa493cv1_2.json",
+          "total_reward": 3.6666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.6666666666666665,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        }
+      ],
+      "300": [
+        {
+          "instance_id": "pndurette__gTTS.dbcda4f3.combine_file__tg2rjx0h",
+          "path": "all_steps/step_300/train/pndurette__gTTS.dbcda4f3.combine_file__tg2rjx0h_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "pndurette__gTTS.dbcda4f3.combine_file__tg2rjx0h",
+          "path": "all_steps/step_300/train/pndurette__gTTS.dbcda4f3.combine_file__tg2rjx0h_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "encode__starlette.db5063c2.combine_file__ophnfi53",
+          "path": "all_steps/step_300/train/encode__starlette.db5063c2.combine_file__ophnfi53_0.json",
+          "total_reward": 3.6666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.6666666666666665,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "pygments__pygments.27649ebb.combine_file__7n7rzpjy",
+          "path": "all_steps/step_300/train/pygments__pygments.27649ebb.combine_file__7n7rzpjy_0.json",
+          "total_reward": 3.8,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.8,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.8,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        }
+      ],
+      "400": [
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.combine_file__oioj49cy",
+          "path": "all_steps/step_400/train/scanny__python-pptx.278b47b1.combine_file__oioj49cy_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "encode__starlette.db5063c2.combine_file__pg1dfk01",
+          "path": "all_steps/step_400/train/encode__starlette.db5063c2.combine_file__pg1dfk01_1.json",
+          "total_reward": 3.333333333333333,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.333333333333333,
+            "file_reward": 1.0,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "mozilla__bleach.73871d76.combine_file__mn08r5zz",
+          "path": "all_steps/step_400/train/mozilla__bleach.73871d76.combine_file__mn08r5zz_2.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "tweepy__tweepy.91a41c6e.combine_file__ie8msejq",
+          "path": "all_steps/step_400/train/tweepy__tweepy.91a41c6e.combine_file__ie8msejq_0.json",
+          "total_reward": 3.857142857142857,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.857142857142857,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.8571428571428571,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        }
+      ]
+    },
+    "combine_module": {
+      "1": [
+        {
+          "instance_id": "agronholm__exceptiongroup.0b4f4937.combine_module__dy8wk66i",
+          "path": "all_steps/step_1/train/agronholm__exceptiongroup.0b4f4937.combine_module__dy8wk66i_3.json",
+          "total_reward": 1.6666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.6666666666666665,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.5,
+            "entity_reward": 0.5,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "python-trio__trio.cfbbe2c1.combine_module__q3rcd2x1",
+          "path": "all_steps/step_1/train/python-trio__trio.cfbbe2c1.combine_module__q3rcd2x1_2.json",
+          "total_reward": 0.25,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.25,
+            "file_reward": 0.25,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff.50a1c4b6.combine_module__vz8v2chj",
+          "path": "all_steps/step_1/train/sqlfluff__sqlfluff.50a1c4b6.combine_module__vz8v2chj_1.json",
+          "total_reward": 1.4666666666666668,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.4666666666666668,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.4,
+            "entity_reward": 0.4,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "python-trio__trio.cfbbe2c1.combine_module__q3rcd2x1",
+          "path": "all_steps/step_1/train/python-trio__trio.cfbbe2c1.combine_module__q3rcd2x1_0.json",
+          "total_reward": 0.05333333333333332,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.05333333333333332,
+            "file_reward": 0.05333333333333332,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 0
+        }
+      ],
+      "100": [
+        {
+          "instance_id": "marshmallow-code__marshmallow.9716fc62.combine_module__efby7rke",
+          "path": "all_steps/step_100/train/marshmallow-code__marshmallow.9716fc62.combine_module__efby7rke_3.json",
+          "total_reward": 2.6666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.6666666666666665,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.5,
+            "entity_reward": 0.5,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "Mimino666__langdetect.a1598f1a.combine_module__kgo82rvs",
+          "path": "all_steps/step_100/train/Mimino666__langdetect.a1598f1a.combine_module__kgo82rvs_2.json",
+          "total_reward": 2.619047619047619,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.619047619047619,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.28571428571428575,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "marshmallow-code__marshmallow.9716fc62.combine_module__efby7rke",
+          "path": "all_steps/step_100/train/marshmallow-code__marshmallow.9716fc62.combine_module__efby7rke_0.json",
+          "total_reward": 2.6666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.6666666666666665,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.5,
+            "entity_reward": 0.5,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "scanny__python-pptx.278b47b1.combine_module__57txm0to",
+          "path": "all_steps/step_100/train/scanny__python-pptx.278b47b1.combine_module__57txm0to_2.json",
+          "total_reward": 2.4,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.4,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.4,
+            "entity_reward": 0.33333333333333337,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        }
+      ],
+      "200": [
+        {
+          "instance_id": "django-money__django-money.835c1ab8.combine_module__jz8djnqa",
+          "path": "all_steps/step_200/train/django-money__django-money.835c1ab8.combine_module__jz8djnqa_2.json",
+          "total_reward": 2.333333333333333,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.3333333333333333,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "django-money__django-money.835c1ab8.combine_module__jz8djnqa",
+          "path": "all_steps/step_200/train/django-money__django-money.835c1ab8.combine_module__jz8djnqa_0.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.6666666666666666,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "django-money__django-money.835c1ab8.combine_module__jz8djnqa",
+          "path": "all_steps/step_200/train/django-money__django-money.835c1ab8.combine_module__jz8djnqa_1.json",
+          "total_reward": 2.333333333333333,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.3333333333333333,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "django-money__django-money.835c1ab8.combine_module__jz8djnqa",
+          "path": "all_steps/step_200/train/django-money__django-money.835c1ab8.combine_module__jz8djnqa_3.json",
+          "total_reward": 2.333333333333333,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.3333333333333333,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.6666666666666666,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ],
+      "300": [
+        {
+          "instance_id": "mozilla__bleach.73871d76.combine_module__bxo72cum",
+          "path": "all_steps/step_300/train/mozilla__bleach.73871d76.combine_module__bxo72cum_2.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "mozilla__bleach.73871d76.combine_module__bxo72cum",
+          "path": "all_steps/step_300/train/mozilla__bleach.73871d76.combine_module__bxo72cum_3.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "mozilla__bleach.73871d76.combine_module__bxo72cum",
+          "path": "all_steps/step_300/train/mozilla__bleach.73871d76.combine_module__bxo72cum_0.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "mozilla__bleach.73871d76.combine_module__bxo72cum",
+          "path": "all_steps/step_300/train/mozilla__bleach.73871d76.combine_module__bxo72cum_1.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        }
+      ],
+      "400": [
+        {
+          "instance_id": "kayak__pypika.1c9646f0.combine_module__fznu3e40",
+          "path": "all_steps/step_400/train/kayak__pypika.1c9646f0.combine_module__fznu3e40_1.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "kayak__pypika.1c9646f0.combine_module__fznu3e40",
+          "path": "all_steps/step_400/train/kayak__pypika.1c9646f0.combine_module__fznu3e40_2.json",
+          "total_reward": 3.25,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.25,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.25,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "pandas-dev__pandas.95280573.combine_module__98cw8au8",
+          "path": "all_steps/step_400/train/pandas-dev__pandas.95280573.combine_module__98cw8au8_3.json",
+          "total_reward": 2.1666666666666665,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.1666666666666665,
+            "file_reward": 0.5,
+            "module_reward": 0.3333333333333333,
+            "entity_reward": 0.3333333333333333,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "kayak__pypika.1c9646f0.combine_module__fznu3e40",
+          "path": "all_steps/step_400/train/kayak__pypika.1c9646f0.combine_module__fznu3e40_3.json",
+          "total_reward": 3.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 2.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ]
+    },
+    "lm_rewrite": {
+      "1": [
+        {
+          "instance_id": "encode__starlette.db5063c2.lm_rewrite__m4m0cwnn",
+          "path": "all_steps/step_1/train/encode__starlette.db5063c2.lm_rewrite__m4m0cwnn_1.json",
+          "total_reward": 0.5,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.5,
+            "file_reward": 0.5,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "mozilla__bleach.73871d76.lm_rewrite__xitqjmoy",
+          "path": "all_steps/step_1/train/mozilla__bleach.73871d76.lm_rewrite__xitqjmoy_2.json",
+          "total_reward": 0.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0,
+            "file_reward": 0,
+            "module_reward": 0,
+            "entity_reward": 0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "davidhalter__parso.338a5760.lm_rewrite__5jqkg0sx",
+          "path": "all_steps/step_1/train/davidhalter__parso.338a5760.lm_rewrite__5jqkg0sx_0.json",
+          "total_reward": 0.6666666666666666,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.6666666666666666,
+            "file_reward": 0.6666666666666666,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "facelessuser__soupsieve.a8080d97.lm_rewrite__lio6ke29",
+          "path": "all_steps/step_1/train/facelessuser__soupsieve.a8080d97.lm_rewrite__lio6ke29_3.json",
+          "total_reward": 0.8333333333333334,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.8333333333333334,
+            "file_reward": 0.5,
+            "module_reward": 0.33333333333333337,
+            "entity_reward": 0.0,
+            "multiturn_reward": 0.0
+          },
+          "run_id": 3
+        }
+      ],
+      "100": [
+        {
+          "instance_id": "mozilla__bleach.73871d76.lm_rewrite__g09qzt6r",
+          "path": "all_steps/step_100/train/mozilla__bleach.73871d76.lm_rewrite__g09qzt6r_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "mozilla__bleach.73871d76.lm_rewrite__g09qzt6r",
+          "path": "all_steps/step_100/train/mozilla__bleach.73871d76.lm_rewrite__g09qzt6r_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "kurtmckee__feedparser.cad965a3.lm_rewrite__el1lzdxs",
+          "path": "all_steps/step_100/train/kurtmckee__feedparser.cad965a3.lm_rewrite__el1lzdxs_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "kurtmckee__feedparser.cad965a3.lm_rewrite__el1lzdxs",
+          "path": "all_steps/step_100/train/kurtmckee__feedparser.cad965a3.lm_rewrite__el1lzdxs_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        }
+      ],
+      "200": [
+        {
+          "instance_id": "alecthomas__voluptuous.a7a55f83.lm_rewrite__6q829zhi",
+          "path": "all_steps/step_200/train/alecthomas__voluptuous.a7a55f83.lm_rewrite__6q829zhi_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff.50a1c4b6.lm_rewrite__vbj6k5tl",
+          "path": "all_steps/step_200/train/sqlfluff__sqlfluff.50a1c4b6.lm_rewrite__vbj6k5tl_2.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "getnikola__nikola.0f4c230e.lm_rewrite__p32pn8ys",
+          "path": "all_steps/step_200/train/getnikola__nikola.0f4c230e.lm_rewrite__p32pn8ys_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "dask__dask.5f61e423.lm_rewrite__7t2k5pb1",
+          "path": "all_steps/step_200/train/dask__dask.5f61e423.lm_rewrite__7t2k5pb1_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        }
+      ],
+      "300": [
+        {
+          "instance_id": "python-trio__trio.cfbbe2c1.lm_rewrite__8aghtrdw",
+          "path": "all_steps/step_300/train/python-trio__trio.cfbbe2c1.lm_rewrite__8aghtrdw_3.json",
+          "total_reward": 2.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.0,
+            "file_reward": 1.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "luozhouyang__python-string-similarity.115acaac.lm_rewrite__7v4jlejg",
+          "path": "all_steps/step_300/train/luozhouyang__python-string-similarity.115acaac.lm_rewrite__7v4jlejg_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "luozhouyang__python-string-similarity.115acaac.lm_rewrite__7v4jlejg",
+          "path": "all_steps/step_300/train/luozhouyang__python-string-similarity.115acaac.lm_rewrite__7v4jlejg_1.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 1
+        },
+        {
+          "instance_id": "python-trio__trio.cfbbe2c1.lm_rewrite__8aghtrdw",
+          "path": "all_steps/step_300/train/python-trio__trio.cfbbe2c1.lm_rewrite__8aghtrdw_0.json",
+          "total_reward": 2.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 1.0,
+            "file_reward": 1.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        }
+      ],
+      "400": [
+        {
+          "instance_id": "marshmallow-code__webargs.dbde72fe.lm_rewrite__owgcs6kp",
+          "path": "all_steps/step_400/train/marshmallow-code__webargs.dbde72fe.lm_rewrite__owgcs6kp_0.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        },
+        {
+          "instance_id": "pandas-dev__pandas.95280573.lm_rewrite__f793gmf7",
+          "path": "all_steps/step_400/train/pandas-dev__pandas.95280573.lm_rewrite__f793gmf7_2.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 2
+        },
+        {
+          "instance_id": "PyCQA__flake8.cf1542ce.lm_rewrite__3y6aw3tc",
+          "path": "all_steps/step_400/train/PyCQA__flake8.cf1542ce.lm_rewrite__3y6aw3tc_3.json",
+          "total_reward": 4.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 3.0,
+            "file_reward": 1.0,
+            "module_reward": 1.0,
+            "entity_reward": 1.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 3
+        },
+        {
+          "instance_id": "pandas-dev__pandas.95280573.lm_rewrite__f793gmf7",
+          "path": "all_steps/step_400/train/pandas-dev__pandas.95280573.lm_rewrite__f793gmf7_0.json",
+          "total_reward": 1.0,
+          "reward_dict": {
+            "multilevel_localization_f1_reward": 0.0,
+            "file_reward": 0.0,
+            "module_reward": 0.0,
+            "entity_reward": 0.0,
+            "multiturn_reward": 1.0
+          },
+          "run_id": 0
+        }
+      ]
+    }
+  },
+  "sampling": "random per family per band with deterministic seed",
+  "output_truncation": "first 4 non-empty lines"
+}
